@@ -1,0 +1,10 @@
+ordenador
+ratón
+servidor
+código
+internet
+programa
+aplicación
+núcleo
+red
+bilingüe

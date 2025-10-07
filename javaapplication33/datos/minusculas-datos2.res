@@ -1,0 +1,10 @@
+montaña
+río
+océano
+desierto
+láguna
+pradera
+valle
+ciudad
+árbol
+pingüino

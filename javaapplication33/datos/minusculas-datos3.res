@@ -1,0 +1,9 @@
+país
+canción
+maíz
+raíz
+algoritmo
+árbol
+sofá
+rubí
+vergüenza
